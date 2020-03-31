@@ -1,17 +1,18 @@
 I think this is the best way:
+
 1. Raise $1m in cash
 2. Buy outright
 3. Business plan + bank + remortgage
 
 $1m is small enough. 
 
-Lease purchase option while possible adds complexity. Open to flow and feedback
+A lease purchase option is possible but adds complexity. Open to flow and feedback and warm introductions.
 
 https://en.wikipedia.org/wiki/Lease-option
 
 > In a lease-option, a property owner and tenant agree that, at the end of a specified rental period for a given property, the renter has the option of purchasing the property.
 
-### 1️⃣ Holding company 2️⃣ Operating compan
+### 1️⃣ Holding company 2️⃣ Operating company
 
 <p>
 	Synergies and benefits:<br>

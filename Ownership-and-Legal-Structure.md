@@ -26,7 +26,7 @@ https://en.wikipedia.org/wiki/Lease-option
 </p>
 
 <p>
-	<i>(this is important because there is always a risk of 2️⃣going bankrupt, in that way 1️⃣ ownership of the island is preserved)</i>
+	<i>(this is important because there is always a risk of 2️⃣going bankrupt, in that way 1️⃣ ownership of the island is preserved, it also reduces liability)</i>
 </p>
 
 <p>
@@ -37,10 +37,15 @@ https://en.wikipedia.org/wiki/Lease-option
 	Investors in 1️⃣ are not just buying a piece land, they are enabling 2️⃣ to generate profit and pay the rent. They can at will become investors in 2️⃣ and we estimate it can be a popular option.
 
 
-One the 1️⃣ purchase is done, let's talk to the bank to release cash and reinvest in 2️⃣.
+Once the 1️⃣ purchase is done, let's talk to the bank to release cash and reinvest in 2️⃣.
 
 We  believe mental health is the most pressing issue but we will welcome elements of other ideas too. See also:
 
 * <a href="https://www.flowgenomeproject.com/">Flow Genome Project</a>
 * <a href="https://innovasishotels.com/">Innovasis Hotels</a>
 * <a href="https://astralship.org">astralship.org</a>
+
+
+### Inspiration
+
+Ability to structure the deal: https://youtu.be/J_k_rqMfOOw

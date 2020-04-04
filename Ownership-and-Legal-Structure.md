@@ -4,11 +4,9 @@ I think this is the best way:
 2. Buy outright
 3. Business plan + bank + remortgage
 
-$1m is small enough. 
+$1m is small enough to buy it outright.
 
-A lease purchase option is possible but adds complexity. Open to flow and feedback and warm introductions.
-
-https://en.wikipedia.org/wiki/Lease-option
+A lease purchase option - https://en.wikipedia.org/wiki/Lease-option - is possible but adds complexity.
 
 > In a lease-option, a property owner and tenant agree that, at the end of a specified rental period for a given property, the renter has the option of purchasing the property.
 
@@ -38,6 +36,14 @@ https://en.wikipedia.org/wiki/Lease-option
 
 
 Once the 1️⃣ purchase is done, let's talk to the bank to release cash and reinvest in 2️⃣.
+
+### Service providers for incorporation
+
+* https://korporatio.com/
+* https://twitter.com/lex_DAO
+* https://polymath.network/
+
+### Alternative business plan
 
 We  believe mental health is the most pressing issue but we will welcome elements of other ideas too. See also:
 

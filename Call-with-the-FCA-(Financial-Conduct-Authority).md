@@ -1,0 +1,29 @@
+### 2020-04-07 
+
+#### Cryptoassets
+
+* Search for "5mld"
+* https://www.fca.org.uk/firms/financial-crime/cryptoassets-aml-ctf-regime
+* https://www.fca.org.uk/cryptoassets-aml-ctf-regime/register
+* https://www.fca.org.uk/publication/documents/cryptoasset-registration-flowchart.pdf
+
+The "5mld" means "Fifth Money Laundering Directive"
+
+https://www.gov.uk/government/consultations/transposition-of-the-fifth-money-laundering-directive
+
+> The final regulations were laid in Parliament on 20 December 2019 and came into force on 10 January 2020.
+
+### Registration in Estonia
+
+99% the company will be registered in Estonia, it simply makes sense.
+
+Some investors will come from London, my professional network is here, easier to make intros.
+
+* https://www.fca.org.uk/firms/passporting
+
+> A firm authorised in an EEA state can offer certain products or services in the UK and other EEA states if it has the relevant passport. 
+
+Basically - I'll call (or email) Estonian regulator and ask for the advice.
+
+### Personal opinion why I don't like FCA?
+

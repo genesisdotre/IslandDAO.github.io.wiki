@@ -25,6 +25,8 @@ Some investors will come from London, my professional network is here, easier to
 
 Basically - I'll call (or email) Estonian regulator and ask for the advice.
 
+**TODO:** https://www.fi.ee/en/financial-supervision/contacts
+
 ### Call reference number
 
 https://genesis.re/encryption/

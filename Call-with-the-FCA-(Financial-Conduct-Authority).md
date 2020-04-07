@@ -27,3 +27,5 @@ Basically - I'll call (or email) Estonian regulator and ask for the advice.
 
 ### Personal opinion why I don't like FCA?
 
+* _"The Complete Handbook, Including Glossary and Including Listing, Disclosure and Prospectus Rules"_ - https://www.tsoshop.co.uk/bookstore.asp?FO=1350564 -  **£3641.00** - information wants to be free, charging this amount of money for a couple of books is disgraceful
+* I was asking for "**CLEAR YES** or **CLEAR NO**" - they cannot give me the answer, only a law firm can give me the advice. The trouble is - it will remain in the realm of advice - not in the realm of **DECISION**.

@@ -25,6 +25,15 @@ Some investors will come from London, my professional network is here, easier to
 
 Basically - I'll call (or email) Estonian regulator and ask for the advice.
 
+### Call reference number
+
+https://genesis.re/encryption/
+```
+U2FsdGVkX1/+pjjusGCn6mH/0higoa7ZTYDMq2lsxQyD2yfe7MJlJBIozfUtBjyl
+```
+
+_(we operate fully transparently but we preserve privacy when necessary)_
+
 ### Personal opinion why I don't like FCA?
 
 * _"The Complete Handbook, Including Glossary and Including Listing, Disclosure and Prospectus Rules"_ - https://www.tsoshop.co.uk/bookstore.asp?FO=1350564 -  **£3641.00** - information wants to be free, charging this amount of money for a couple of books is disgraceful

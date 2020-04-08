@@ -1,19 +1,26 @@
+### Type of investors
+Professional firms, VC, private equity, family office
+
+Accredited investors
+
+Mom-and-pop shops
+
+
+
+### Affiliate
+
 
 
 ### Bank wire
 
 ### Other forms of payment accepted
-
-BTC
-ETH
-ERC20
-PayPal
-Payment card
-
-Physical gold
-
-
-### WeChat
-I was to China and WeChat / Alipay is huge... Of course we want to accept China and WeChat
+* Payment card
+* PayPal
+* BTC / ETH / cryptocurrencies
+* Google Pay / Apple Pay / Amazon Pay / Facebook Pay (Libra)
+* Neteller / Skrill / Western Union
+* Physical gold / silver
+* Stock certificates
+* WeChat
 
 <img src="http://marsrobertson.com/mars-wechat.png" width="400">

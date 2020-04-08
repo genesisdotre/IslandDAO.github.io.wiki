@@ -1,16 +1,4 @@
-I think this is the best way:
-
-1. Raise $1m in cash
-2. Buy outright
-3. Business plan + bank + remortgage
-
-$1m is small enough to buy it outright.
-
-A lease purchase option - https://en.wikipedia.org/wiki/Lease-option - is possible but adds complexity.
-
-> In a lease-option, a property owner and tenant agree that, at the end of a specified rental period for a given property, the renter has the option of purchasing the property.
-
-### 1️⃣ Holding company 2️⃣ Operating company
+### 1️⃣ Holding company 2️⃣ Operating company _(initial plan)_
 
 <p>
 	Synergies and benefits:<br>
@@ -37,21 +25,32 @@ A lease purchase option - https://en.wikipedia.org/wiki/Lease-option - is possib
 
 Once the 1️⃣ purchase is done, let's talk to the bank to release cash and reinvest in 2️⃣.
 
+### Alternative plan
+
+The moment you make a mental transition from 1 to 2, then you can easily stack 3 and multiple 4 on top of that...
+
+* 1️⃣ Land ownership
+* 2️⃣ Real-estate ownership _(probably 1️⃣ and 2️⃣can be combined into one)_
+* 3️⃣ Real-estate maintenance _(it could be a company that employs local people generating jobs)_
+* 4️⃣4️⃣4️⃣4️⃣4️⃣ Events, seminars, conferences, activities, day to day customer service
+
+There could be multiple 4️⃣4️⃣4️⃣4️⃣4️⃣ companies:
+* **Primary: mental health care **
+* <a href="https://www.flowgenomeproject.com/">Flow Genome Project</a>
+* Writer`s retreat (in Winter)
+* Company retreat
+* Kids, scouts
+
 ### Service providers for incorporation
 
 * https://korporatio.com/
 * https://twitter.com/lex_DAO
 * https://polymath.network/
 
-### Alternative business plan
-
-We  believe mental health is the most pressing issue but we will welcome elements of other ideas too. See also:
-
-* <a href="https://www.flowgenomeproject.com/">Flow Genome Project</a>
-* <a href="https://innovasishotels.com/">Innovasis Hotels</a>
-* <a href="https://astralship.org">astralship.org</a>
-
-
 ### Inspiration
 
 Ability to structure the deal: https://youtu.be/J_k_rqMfOOw
+
+A lease purchase option - https://en.wikipedia.org/wiki/Lease-option - is possible but adds complexity.
+
+> In a lease-option, a property owner and tenant agree that, at the end of a specified rental period for a given property, the renter has the option of purchasing the property.

@@ -1,4 +1,5 @@
 ### Type of investors
+
 #### 1. Professional firms, VC, private equity, family office
 
 #### 2. Accredited investors
@@ -12,7 +13,18 @@
 * United States
 * China
 
-### Form of ownership
+### Form of ownership
+
+* https://investinestonia.com/business-in-estonia/establishing-company/legal-forms/
+* # # https://learn.e-resident.gov.ee/hc/en-us/articles/360002468417-Forms-of-business
+> According to the Commercial Code, there are five forms of business entities:
+> 
+> * private limited company (OÜ)
+> * public limited company (AS)
+> * general partnership (TÜ)
+> * limited partnership (UÜ)
+> * commercial association (ühistu)
+
 
 
 ### Forms of payment accepted

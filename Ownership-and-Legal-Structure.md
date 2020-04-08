@@ -1,3 +1,9 @@
+Work in progress.
+
+Request for comments.
+
+Feedback much appreciated.
+
 ### 1️⃣ Holding company 2️⃣ Operating company _(initial plan)_
 
 <p>
@@ -35,17 +41,20 @@ The moment you make a mental transition from 1 to 2, then you can easily stack 3
 * 4️⃣4️⃣4️⃣4️⃣4️⃣ Events, seminars, conferences, activities, day to day customer service
 
 There could be multiple 4️⃣4️⃣4️⃣4️⃣4️⃣ companies:
-* **Primary: mental health care **
+* **Primary: mental health care**
 * <a href="https://www.flowgenomeproject.com/">Flow Genome Project</a>
-* Writer`s retreat (in Winter)
+* Writer's retreat (in Winter)
 * Company retreat
 * Kids, scouts
 
 ### Service providers for incorporation
 
+99% all the legal vehicles will be incorporated in Estonia, it simply makes sense.
+
+* https://www.xolo.io/ (formerly LeapIN)
 * https://korporatio.com/
 * https://twitter.com/lex_DAO
-* https://polymath.network/
+* STO: https://polymath.network/ + https://harbor.com/
 
 ### Inspiration
 

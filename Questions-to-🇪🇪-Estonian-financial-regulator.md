@@ -1,26 +1,44 @@
 ### Type of investors
-Professional firms, VC, private equity, family office
+#### 1. Professional firms, VC, private equity, family office
 
-Accredited investors
+#### 2. Accredited investors
 
-Mom-and-pop shops
+#### 3. Mom-and-pop shops
+
+### Geographical location of the investors
+
+* European Union
+* European Economic Area (Switzerland, Liechtenstein)
+* United States
+* China
+
+### Form of ownership
 
 
-
-### Affiliate
-
-
-
-### Bank wire
-
-### Other forms of payment accepted
+### Forms of payment accepted
+* Bank wire
 * Payment card
 * PayPal
 * BTC / ETH / cryptocurrencies
 * Google Pay / Apple Pay / Amazon Pay / Facebook Pay (Libra)
 * Neteller / Skrill / Western Union
-* Physical gold / silver
+* Physical gold / silver / metals / diamonds
 * Stock certificates
 * WeChat
 
-<img src="http://marsrobertson.com/mars-wechat.png" width="400">
+<img src="http://marsrobertson.com/mars-wechat.png" width="300">
+
+### Affiliate / referral / commission
+I would like to incentivize others to promote the business plan.
+
+I would like to offer a commission for each successful referral, it is called the https://en.wikipedia.org/wiki/Affiliate_marketing
+
+Can I do this on a multi-level basis?
+
+### Protecting investors from fraud
+
+I'm 100% in the "don't trust, verify" camp.
+
+Ideally, I'd be looking for a bank account that offers fraud prevention features. In other words, I would like to completely elimate the trust component.
+
+See also this wiki page: <a href="https://github.com/IslandDAO/IslandDAO.github.io/wiki/Which-bank-to-choose%3F">Which bank to choose?</a>

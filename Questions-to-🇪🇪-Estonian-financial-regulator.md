@@ -1,6 +1,8 @@
 These are some general considerations we've been thinking about.
 
-Some of them may appear obvious but our target audience is very broad, we decided to cover all the points, no matter how basic.
+Some of them may appear obvious but our target audience is very broad, we decided to cover all the points, no matter how basic and seemingly obvious.
+
+Nothing is seemingly obvious when doing international business and touching $1m sums of money.
 
 ### 1. Types of investors
 
@@ -24,11 +26,9 @@ The geographical location of the investors is also "open for business":
 
 ### 2. Shares, equity, valuation, amount of money sought. 
 
+**See also: <a href="https://github.com/IslandDAO/IslandDAO.github.io/wiki/Ownership-and-Legal-Structure">Ownership and Legal Structure</a>.**
+
 **$1m is the price for the island and is good enough to get started.**
-
-**The post-money valuation of the company groups to be established at $3m.** 
-
-**See <a href="https://github.com/IslandDAO/IslandDAO.github.io/wiki/Ownership-and-Legal-Structure">Ownership and Legal Structure</a>**
 
 **$1m appears like a stretch but is sufficient to get started, get the ball rolling.**
 

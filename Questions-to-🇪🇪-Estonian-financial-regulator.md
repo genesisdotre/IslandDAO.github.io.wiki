@@ -26,7 +26,7 @@ The geographical location of the investors is also "open for business":
 
 ### 2. Shares, equity, valuation, amount of money sought. 
 
-**See also: <a href="https://github.com/IslandDAO/IslandDAO.github.io/wiki/Ownership-and-Legal-Structure">Ownership and Legal Structure</a> and <a href="https://github.com/IslandDAO/IslandDAO.github.io/wiki/Financial-magic">Financial magic</a>.
+**See also: <a href="https://github.com/IslandDAO/IslandDAO.github.io/wiki/Ownership-and-Legal-Structure">Ownership and Legal Structure</a> and <a href="https://github.com/IslandDAO/IslandDAO.github.io/wiki/Financial-magic">Financial magic</a>.**
 
 **$1m is the price for the island and is good enough to get started.**
 

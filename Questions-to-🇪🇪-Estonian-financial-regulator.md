@@ -1,4 +1,8 @@
-### Type of investors
+These are some general considerations we've been thinking about.
+
+Some of them may appear obvious but our target audience is very broad, we decided to cover all the points, no matter how basic.
+
+### Types of investors
 
 We would like to be open for business, regardless of where is the investment coming from.
 
@@ -27,26 +31,17 @@ Open for business, regardless of the geographical location
 * United States
 * China
 
-### Amount of money sought $3m ($1m soft launch)
+### Shares, equity, valuation, amount of money sought. 
 
-$1m is the price for the island and is good enough to get started. In fact, even a smaller amount might be OK, this is due to https://en.wikipedia.org/wiki/Lease-option
+$1m is the price for the island and is good enough to get started. See <a href="https://github.com/IslandDAO/IslandDAO.github.io/wiki/Ownership-and-Legal-Structure">Ownership and Legal Structure</a>
 
-To have enough capital to erect buildings, we estimate
+The $1m will buy the island. Island + business plan will be enough.
 
-
-### Issuing shares and equity valuation
-
-* See <a href="https://github.com/IslandDAO/IslandDAO.github.io/wiki/Personal-compensation">Personal compensantion</a>
-* See <a href="https://github.com/IslandDAO/IslandDAO.github.io/wiki/Ownership-and-Legal-Structure">Ownership and Legal Structure</a>
-
-Goal:
-* I (Mars Robertson) make money have joy while doing it
-* Investors make money and are protected
-* Happy customers, local jobs created, regenerative ecosystems, the advancement of humanity
-* Always doing business in a way that everyone wins
 
 ### Forms of payment accepted
-Which of these are OK, which of these are not OK, definitely don't want to overcomplicate:
+Which of these are OK, which of these are not OK? 
+
+Definitely don't want to overcomplicate, might be easier to simplify and require use of centralized 💶🇪🇺🇪🇪€ EURO money.
 
 * Bank wire
 * Card payment
@@ -85,7 +80,7 @@ We would like to:
 1. Be able to receive investment in the form of cryptocurrency
 2. Be able to issue shares in the form of cryptocurrency (ERC-20 token on Ethereum)
 
-Not sure if crypto-currency is applicable to us:
+Not sure if crypto-currency regulation would be applicable to us:
 * https://estoniancompanyregistration.com/cryptocurrency-company
 * https://www.rask.ee/news/estonian-parliament-passes-new-significant-legislation-changes-for-virtual-currency-service-provider
 
@@ -106,3 +101,19 @@ We are 100% in the "don't trust, verify" camp.
 Ideally, we would be looking for a bank account that offers fraud prevention features. In other words, we would like to completely eliminate the trust component.
 
 See also this wiki page: <a href="https://github.com/IslandDAO/IslandDAO.github.io/wiki/Which-bank-to-choose%3F">Which bank to choose?</a>
+
+### Use of crowdfunding platforms
+
+Equity crowdfunding:
+* https://www.seedrs.com/pages/campaign-ts-cs
+* https://www.crowdcube.com/explore/company-terms
+
+Others:
+* https://www.kickstarter.com/terms-of-use
+> We’re located in New York, and any disputes with us have to be handled in New York under New York State law.
+* https://www.indiegogo.com/about/terms
+* https://www.gofundme.com/terms/
+
+### Selling tickets for a reconnaissance due-diligence tour
+
+Is it OK to sell ticket to a trip and include `0.1%` equity in the package?

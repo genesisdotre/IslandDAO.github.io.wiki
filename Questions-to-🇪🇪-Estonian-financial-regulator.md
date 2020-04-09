@@ -6,9 +6,9 @@ Some of them may appear obvious but our target audience is very broad, we decide
 
 We would like to be open for business, regardless of where is the investment coming from.
 
-A) Professional firms, VC, private equity, family office
-B) <a href="https://en.wikipedia.org/wiki/Accredited_investor">Accredited investors</a> - _"An accredited or sophisticated investor is an investor with a special status under financial regulation laws"_
-C) Mom-and-pop shops
+* **A)** Professional firms, VC, private equity, family office
+* **B)** <a href="https://en.wikipedia.org/wiki/Accredited_investor">Accredited investors</a> - _"An accredited or sophisticated investor is an investor with a special status under financial regulation laws"_
+* **C)** Mom-and-pop shops
 
 We believe in freedom of transactions and as much as possible we would like to invite everyone to participate.
 
@@ -26,14 +26,19 @@ The geographical location of the investors is also "open for business":
 
 **$1m is the price for the island and is good enough to get started.**
 
-See <a href="https://github.com/IslandDAO/IslandDAO.github.io/wiki/Ownership-and-Legal-Structure">Ownership and Legal Structure</a>
+**The post-money valuation of the company groups to be established at $3m.** 
 
-It is good enough because ownership of the island + business plan will be enough to get a mortgage from a bank to develop real-estate on the island in parallel to sales & marketing of 4️⃣4️⃣4️⃣4️⃣4️⃣ operating companies.
+**See <a href="https://github.com/IslandDAO/IslandDAO.github.io/wiki/Ownership-and-Legal-Structure">Ownership and Legal Structure</a>**
 
-It appears like a stretch. We would be much more comfortable with $3m:
-* $1m island (must have)
-* $1m buildings
-* $1m operating company
+**$1m appears like a stretch but is sufficient to get started, get the ball rolling.**
+
+It is good enough because ownership of the island + business plan will be sufficient to get a mortgage from a bank _(ideally negative interest rates)_ to develop real-estate on the island in parallel to sales & marketing of 4️⃣4️⃣4️⃣4️⃣4️⃣ operating companies that will not require that much capital
+
+We would like to know what is the process of issuing shares:
+* **A)** Can it be done totally online?
+* **B)** Can it be done to non E-Residents?
+* **C)** Can it be governed by the code or individual investment agreements?
+* **D)** Does it happen automatically once money lands in the bank account?
 
 ### 3. Forms of payment accepted
 Which of these are OK, which of these are not OK? 

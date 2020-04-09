@@ -121,4 +121,7 @@ Is it OK to sell ticket to a trip and include `0.1%` equity in the package?
 
 ### 10. Selling services in the future?
 
-Can someone buy $1k worth of services to be delivered in the future? 
+Can someone buy $1k worth of services that will be delivered in the future? 
+<!--
+<img src="https://i.imgur.com/j4JHZGu.jpg" width=800>
+-->

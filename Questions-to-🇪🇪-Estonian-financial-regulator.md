@@ -12,6 +12,12 @@ https://en.wikipedia.org/wiki/Accredited_investor
 
 #### 3. Mom-and-pop shops
 
+We believe in freedom of transactions and as much as possible we would like to invite everyone to participate.
+
+https://twitter.com/brucefenton/status/1207659740043587584
+
+<img src="https://i.imgur.com/xAogk4X.png" width=400/>
+
 #### Geographical location of the investors
 
 Open for business, regardless of the geographical location
@@ -23,21 +29,21 @@ Open for business, regardless of the geographical location
 
 ### Amount of money sought $3m ($1m soft launch)
 
+$1m is the price for the island and is good enough to get started. In fact, even a smaller amount might be OK, this is due to https://en.wikipedia.org/wiki/Lease-option
+
+To have enough capital to erect buildings, we estimate
 
 
 ### Issuing shares and equity valuation
 
-See <a href="https://github.com/IslandDAO/IslandDAO.github.io/wiki/Personal-compensation">Personal compensantion</a>
-See <a href="https://github.com/IslandDAO/IslandDAO.github.io/wiki/Ownership-and-Legal-Structure">Ownership and Legal Structure</a>
+* See <a href="https://github.com/IslandDAO/IslandDAO.github.io/wiki/Personal-compensation">Personal compensantion</a>
+* See <a href="https://github.com/IslandDAO/IslandDAO.github.io/wiki/Ownership-and-Legal-Structure">Ownership and Legal Structure</a>
 
 Goal:
 * I (Mars Robertson) make money have joy while doing it
-* Investors make money
+* Investors make money and are protected
 * Happy customers, local jobs created, regenerative ecosystems, the advancement of humanity
 * Always doing business in a way that everyone wins
-
-
-
 
 ### Forms of payment accepted
 Which of these are OK, which of these are not OK, definitely don't want to overcomplicate:

@@ -2,19 +2,13 @@ These are some general considerations we've been thinking about.
 
 Some of them may appear obvious but our target audience is very broad, we decided to cover all the points, no matter how basic.
 
-### Types of investors
+### 1. Types of investors
 
 We would like to be open for business, regardless of where is the investment coming from.
 
-#### 1. Professional firms, VC, private equity, family office
-
-#### 2. Accredited investors
-
-https://en.wikipedia.org/wiki/Accredited_investor
-
-> An accredited or sophisticated investor is an investor with a special status under financial regulation laws.
-
-#### 3. Mom-and-pop shops
+A) Professional firms, VC, private equity, family office
+B) <a href="https://en.wikipedia.org/wiki/Accredited_investor">Accredited investors</a> - _"An accredited or sophisticated investor is an investor with a special status under financial regulation laws"_
+C) Mom-and-pop shops
 
 We believe in freedom of transactions and as much as possible we would like to invite everyone to participate.
 
@@ -22,23 +16,26 @@ https://twitter.com/brucefenton/status/1207659740043587584
 
 <img src="https://i.imgur.com/xAogk4X.png" width=400/>
 
-#### Geographical location of the investors
-
-Open for business, regardless of the geographical location
-
+The geographical location of the investors is also "open for business":
 * European Union
 * European Economic Area (Switzerland, Liechtenstein)
 * United States
 * China
 
-### Shares, equity, valuation, amount of money sought. 
+### 2. Shares, equity, valuation, amount of money sought. 
 
-$1m is the price for the island and is good enough to get started. See <a href="https://github.com/IslandDAO/IslandDAO.github.io/wiki/Ownership-and-Legal-Structure">Ownership and Legal Structure</a>
+**$1m is the price for the island and is good enough to get started.**
 
-The $1m will buy the island. Island + business plan will be enough.
+See <a href="https://github.com/IslandDAO/IslandDAO.github.io/wiki/Ownership-and-Legal-Structure">Ownership and Legal Structure</a>
 
+It is good enough because ownership of the island + business plan will be enough to get a mortgage from a bank to develop real-estate on the island in parallel to sales & marketing of 4️⃣4️⃣4️⃣4️⃣4️⃣ operating companies.
 
-### Forms of payment accepted
+It appears like a stretch. We would be much more comfortable with $3m:
+* $1m island (must have)
+* $1m buildings
+* $1m operating company
+
+### 3. Forms of payment accepted
 Which of these are OK, which of these are not OK? 
 
 Definitely don't want to overcomplicate, might be easier to simplify and require use of centralized 💶🇪🇺🇪🇪€ EURO money.
@@ -56,7 +53,7 @@ Definitely don't want to overcomplicate, might be easier to simplify and require
 
 <img src="http://marsrobertson.com/mars-wechat.png" width="300">
 
-### Incorporation
+### 4. Incorporation
 
 **99% it will be private limited company (OÜ)**
 
@@ -74,7 +71,7 @@ Definitely don't want to overcomplicate, might be easier to simplify and require
 
 > As Private limited company is most suited and most used by e-residents.
 
-### Not a crypto-currency company
+### 5. Not a crypto-currency company
 
 We would like to:
 1. Be able to receive investment in the form of cryptocurrency
@@ -84,7 +81,7 @@ Not sure if crypto-currency regulation would be applicable to us:
 * https://estoniancompanyregistration.com/cryptocurrency-company
 * https://www.rask.ee/news/estonian-parliament-passes-new-significant-legislation-changes-for-virtual-currency-service-provider
 
-### Affiliate / referral / commission
+### 6. Affiliate / referral / commission
 We would like to incentivize others to promote the business plan and invest in the company.
 
 We would like to offer a commission for each successful referral, it is called the https://en.wikipedia.org/wiki/Affiliate_marketing
@@ -94,7 +91,7 @@ We would like to offer a commission for each successful referral, it is called t
 
 It's about rewarding people who do the work to connect with investors, sounds legit. We want to ensure it is legally legit.
 
-### Protecting investors from fraud
+### 7. Protecting investors from fraud
 
 We are 100% in the "don't trust, verify" camp.
 
@@ -102,18 +99,21 @@ Ideally, we would be looking for a bank account that offers fraud prevention fea
 
 See also this wiki page: <a href="https://github.com/IslandDAO/IslandDAO.github.io/wiki/Which-bank-to-choose%3F">Which bank to choose?</a>
 
-### Use of crowdfunding platforms
+### 8. Use of crowdfunding platforms
 
 Equity crowdfunding:
 * https://www.seedrs.com/pages/campaign-ts-cs
 * https://www.crowdcube.com/explore/company-terms
 
 Others:
-* https://www.kickstarter.com/terms-of-use
-> We’re located in New York, and any disputes with us have to be handled in New York under New York State law.
+* https://www.kickstarter.com/terms-of-us
 * https://www.indiegogo.com/about/terms
 * https://www.gofundme.com/terms/
 
-### Selling tickets for a reconnaissance due-diligence tour
+### 9. Selling tickets for a reconnaissance due-diligence tour?
 
 Is it OK to sell ticket to a trip and include `0.1%` equity in the package?
+
+### 10. Selling services in the future?
+
+Can someone buy $1k worth of services to be delivered in the future? 

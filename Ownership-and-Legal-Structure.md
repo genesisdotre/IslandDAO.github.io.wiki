@@ -55,6 +55,8 @@ There could be multiple 4️⃣4️⃣4️⃣4️⃣4️⃣ companies:
 * https://korporatio.com/
 * https://twitter.com/lex_DAO
 * STO: https://polymath.network/ + https://harbor.com/
+* https://www.openfinance.io/
+* https://republic.co/
 
 ### Inspiration
 

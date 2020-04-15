@@ -5,7 +5,7 @@
 * Calls to the regulator
 * Putting the deal together
 
-It's real actual time consuming (very rewarding) line of work.
+It all consumes, time, energy, effort, money (small expenses). It's a really rewarding line of work.
 
 ### Customer service 
 
@@ -27,3 +27,9 @@ Always doing business in a way that everyone wins:
 * Investors make money and are protected
 * Happy customers, mental health is a serious issue
 * Local jobs created, regenerative ecosystems, the advancement of humanity
+
+### Form of governance
+
+I’m appreciatiating DAO as a superior form of governance, much stronger that myself but in the initial period I’m ‘de facto’ a leader
+
+See also [What is the fair price for the island?](https://github.com/IslandDAO/IslandDAO.github.io/wiki/What-is-the-fair-price-for-the-island%3F) I'd comfortable to receive commission coming selling the island then reinvesting it in the business. 

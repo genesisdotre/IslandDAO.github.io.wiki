@@ -40,12 +40,7 @@ The moment you make a mental transition from 1 to 2, then you can easily stack 3
 * 3️⃣ Real-estate maintenance _(it could be a company that employs local people generating jobs)_
 * 4️⃣4️⃣4️⃣4️⃣4️⃣ Events, seminars, conferences, activities, day to day customer service
 
-There could be multiple 4️⃣4️⃣4️⃣4️⃣4️⃣ companies:
-* **Primary: mental health care**
-* <a href="https://www.flowgenomeproject.com/">Flow Genome Project</a>
-* Writer's retreat (in Winter)
-* Company retreat
-* Kids, scouts
+There could be multiple [operating 4️⃣4️⃣4️⃣4️⃣4️⃣ companies](https://github.com/IslandDAO/IslandDAO.github.io/wiki/MAPS-Flow-EF-operating-companies)
 
 ### Service providers for incorporation
 

@@ -1,10 +1,29 @@
-Work in progress.
+### Optimized plan
 
-Request for comments.
+* 1️⃣ Land ownership and real-estate
+* 2️⃣ Real-estate maintenance _(local company that employs local people generating jobs)_
+* 3️⃣3️⃣3️⃣3️⃣3️⃣ Events, seminars, conferences, activities, day to day customer service
 
-Feedback much appreciated.
+There could be multiple [operating 3️⃣3️⃣3️⃣3️⃣3️⃣ companies](https://github.com/IslandDAO/IslandDAO.github.io/wiki/Operating-companies)
 
-### 1️⃣ Holding company 2️⃣ Operating company _(initial plan)_
+1️⃣ Will be the most boring, most stable, set-up and forget. It doesn't have to be EU... It will simply hold the assets. 
+
+See [shopping for jurisdiction](https://github.com/IslandDAO/IslandDAO.github.io/wiki/Shopping-for-jurisdiction)
+
+2️⃣ Will be 🇪🇪 Estonian company as it will employ mostly local people
+
+https://www.emta.ee/eng/business-client/income-expenses-supply-profit/income-tax-withheld/national-minimum-wage-rates
+> Since 1 January 2020 the minimum hourly wage rate is 3,48 euros per hour. 
+
+As a matter of policy, the minimal wage is double the minimal wage. I do not know the exact condition of the labour market in that region of Estonia, but double the minimal wage for simple jobs feels acceptable.
+
+I'd also like to suggest part of the salary to include equity in 1️⃣ to encourage employee ownership.
+
+3️⃣3️⃣3️⃣3️⃣3️⃣ Can be DAO, can be an independent company, can be anything and everything.
+
+### Initial plan
+
+1️⃣ Holding company 2️⃣ Operating company 
 
 <p>
 	Synergies and benefits:<br>
@@ -30,17 +49,6 @@ Feedback much appreciated.
 
 
 Once the 1️⃣ purchase is done, let's talk to the bank to release cash and reinvest in 2️⃣.
-
-### Alternative plan
-
-The moment you make a mental transition from 1 to 2, then you can easily stack 3 and multiple 4 on top of that...
-
-* 1️⃣ Land ownership
-* 2️⃣ Real-estate ownership _(probably 1️⃣ and 2️⃣can be combined into one)_
-* 3️⃣ Real-estate maintenance _(it could be a company that employs local people generating jobs)_
-* 4️⃣4️⃣4️⃣4️⃣4️⃣ Events, seminars, conferences, activities, day to day customer service
-
-There could be multiple [operating 4️⃣4️⃣4️⃣4️⃣4️⃣ companies](https://github.com/IslandDAO/IslandDAO.github.io/wiki/Operating-companies)
 
 ### Service providers for incorporation
 

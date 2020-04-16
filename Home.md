@@ -1,8 +1,12 @@
-### Island DAO research
+### 1️⃣ [Which bank to choose?](https://github.com/IslandDAO/IslandDAO.github.io/wiki/Which-bank-to-choose%3F)
 
-* [Questions to 🇪🇪 Estonian financial regulator](https://github.com/IslandDAO/IslandDAO.github.io/wiki/Questions-to-%F0%9F%87%AA%F0%9F%87%AA-Estonian-financial-regulator)
-* [Call with the FCA (Financial Conduct Authority)](https://github.com/IslandDAO/IslandDAO.github.io/wiki/Call-with-the-FCA-(Financial-Conduct-Authority))
-* [Ownership and Legal Structure](https://github.com/IslandDAO/IslandDAO.github.io/wiki/Ownership-and-Legal-Structure)
-* [Which bank to choose?](https://github.com/IslandDAO/IslandDAO.github.io/wiki/Which-bank-to-choose%3F)
-* [Financial magic](https://github.com/IslandDAO/IslandDAO.github.io/wiki/Financial-magic)
-* [Personal compensation](https://github.com/IslandDAO/IslandDAO.github.io/wiki/Personal-compensation)
+### 2️⃣ [Shopping for jurisdiction](https://github.com/IslandDAO/IslandDAO.github.io/wiki/Shopping-for-jurisdiction)
+
+### 3️⃣ [Question to 🇪🇪 Estonian guys](https://github.com/IslandDAO/IslandDAO.github.io/wiki/Questions-to-%F0%9F%87%AA%F0%9F%87%AA-Estonian-financial-regulator)
+
+> In brief, all the questions to 🇪🇪 Estonian regulator are things we are keen to achieve
+
+### 4️⃣ [Operating companies](https://github.com/IslandDAO/IslandDAO.github.io/wiki/Operating-companies)
+
+### 5️⃣ [Ownership and legal structure](https://github.com/IslandDAO/IslandDAO.github.io/wiki/Ownership-and-Legal-Structure)
+

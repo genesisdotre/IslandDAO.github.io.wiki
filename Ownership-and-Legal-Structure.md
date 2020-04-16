@@ -4,7 +4,7 @@
 * 2️⃣ Real-estate maintenance _(local company that employs local people generating jobs)_
 * 3️⃣3️⃣3️⃣3️⃣3️⃣ Events, seminars, conferences, activities, day to day customer service
 
-There could be multiple [operating 3️⃣3️⃣3️⃣3️⃣3️⃣ companies](https://github.com/IslandDAO/IslandDAO.github.io/wiki/Operating-companies)
+There could be multiple 3️⃣3️⃣3️⃣3️⃣3️⃣[operating companies](https://github.com/IslandDAO/IslandDAO.github.io/wiki/Operating-companies)
 
 1️⃣ Will be the most boring, most stable, set-up and forget. It doesn't have to be EU... It will simply hold the assets. 
 

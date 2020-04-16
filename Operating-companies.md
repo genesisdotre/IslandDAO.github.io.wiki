@@ -6,11 +6,15 @@ These are not actual partnerships, these are inspirations. These are companies t
 
 ### MAPS MDMA
 
+Mental healthcare
+
 FDA-approved
 DEA-certified
 
 
-### Flow Genome Project
+### Flow Studies
+https://www.flowgenomeproject.com/
+https://www.flowresearchcollective.com/flow-blocker-quiz
 
 
 
@@ -19,3 +23,11 @@ DEA-certified
 https://en.wikipedia.org/wiki/Entrepreneur_First
 
 > Applicants do not need to have an idea for a business or a team in place before applying, but are evaluated solely on the basis of their ambition and talent.
+
+
+### Backup
+
+
+* Writer's retreat (in Winter)
+* Company retreat
+* Kids, scouts

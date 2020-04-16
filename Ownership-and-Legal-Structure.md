@@ -40,7 +40,7 @@ The moment you make a mental transition from 1 to 2, then you can easily stack 3
 * 3️⃣ Real-estate maintenance _(it could be a company that employs local people generating jobs)_
 * 4️⃣4️⃣4️⃣4️⃣4️⃣ Events, seminars, conferences, activities, day to day customer service
 
-There could be multiple [operating 4️⃣4️⃣4️⃣4️⃣4️⃣ companies](https://github.com/IslandDAO/IslandDAO.github.io/wiki/MAPS-Flow-EF-operating-companies)
+There could be multiple [operating 4️⃣4️⃣4️⃣4️⃣4️⃣ companies](https://github.com/IslandDAO/IslandDAO.github.io/wiki/Operating-companies)
 
 ### Service providers for incorporation
 

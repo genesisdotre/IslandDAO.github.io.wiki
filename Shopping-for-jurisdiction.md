@@ -11,7 +11,12 @@ I thought Delaware C Corp is a typical investment vehicle and tried opening http
 
 > We are currently only available to founders operating in the United States.
 
-We are typically Europe, we are seeking European jurisdiction.
+On the other hand: https://stripe.com/atlas
+
+> Trusted by entrepreneurs in more than 140 countries
+> From New York to New Delhi, thousands of people have started their businesses with Stripe Atlas.
+
+We are typically Europe, we are seeking European jurisdiction. On the other hand, see how we separate [ownership and legal structure](https://github.com/IslandDAO/IslandDAO.github.io/wiki/Ownership-and-Legal-Structure). The main holding company could be Delaware C Corp...
 
 ### 🇵🇱 Poland
 Simply because I have links to Poland.

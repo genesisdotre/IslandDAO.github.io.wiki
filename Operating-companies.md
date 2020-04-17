@@ -38,10 +38,30 @@ Bureaucracy, paperwork, health & safety is pretty huge in the UK, to rent a plac
 
 We are doing something from scratch, the whole thing is designed for flow and human performance optimization.
 
-### Backup
+### Company on-site retreat
+
+With the rise of remote working, many companies do on-site face to face gatherings.
+
+**I like this B2B segment.**
+
+All in the flow :) Just a more efficient, more targetted sales.
+
+### Backup (low season)
 
 * Writer's retreat (in Winter, you stay indoor and focus on the task)
-* Company retreat
 * Kids, scouts, giving back to the community
 
 Obviously the scouts' rule applies: leave the island better than you found it!
+
+### Sales
+
+Startup = Growth ([an essay by Paul Graham](http://www.paulgraham.com/growth.html)). Business = Sales.
+
+The question to the [Estonian regulator](https://github.com/IslandDAO/IslandDAO.github.io/wiki/Questions-to-%F0%9F%87%AA%F0%9F%87%AA-Estonian-financial-regulator#10-selling-services-in-the-future):
+
+> 10. Selling services in the future?
+> Can someone buy $1k worth of services that will be delivered in the future?
+
+It would be amazing if a fast-growing remote-only company could buy $50k worth of retreat to be used in 2 years from now. 
+
+It would be amazing if they become a shareholder of the island at the same time. The trouble with the prepayment is trust and opportunity cost of money.

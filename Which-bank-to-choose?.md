@@ -30,3 +30,17 @@ Anyone can present a business plan that is total 💩💩💩. It's a different 
 ### Revolut?
 
 * https://twitter.com/marsxrobertson/status/1247098373414555649
+
+### Escrow
+
+```
+I would like to ask if you offer escrow services?
+
+I am raising money for a project and I would like to ensure the investors are protected at all times.
+
+On the technical level, the traditional banking system does not have exit scam fraud prevention mechanism and "in theory" I could run away after receiving money.
+
+Being aware of these limitation - your firm has a reputation and is more trustworthy than a "random guy on the internet" like me :)
+
+Alternatively, maybe you have another recommendations how to resolve the situation above?
+```

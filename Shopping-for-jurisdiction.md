@@ -1,22 +1,27 @@
-## Research so far
+**Because the island is in Estonia, Estonia is part of EU, the bias is towards the EU or EEA (European Economic Area) jurisdiction.**
 
-1. I've [called FCA](https://github.com/IslandDAO/IslandDAO.github.io/wiki/Call-with-the-FCA-(Financial-Conduct-Authority)) 🇬🇧 because I'm physically located in the UK
-2. I've sent an email to 🇪🇪[Estonian guys](https://github.com/IslandDAO/IslandDAO.github.io/wiki/Questions-to-%F0%9F%87%AA%F0%9F%87%AA-Estonian-financial-regulator)
+On the other hand, see how we optimize [ownership and legal structure](https://github.com/IslandDAO/IslandDAO.github.io/wiki/Ownership-and-Legal-Structure) and the company that owns the island can be registered in any place on the planet.
 
-## Time to step up the game
+The jurisdiction must be stable and offer access to banking services. See [which bank to choose?
+](https://github.com/IslandDAO/IslandDAO.github.io/wiki/Which-bank-to-choose%3F)
 
-Because the island is in Estonia, Estonia is part of EU, law in the EU is fairly standardized, the genuine suggestion is towards the EU or EEA (European Economic Area) jurisdiction.
+## Progress so far
 
-I thought Delaware C Corp is a typical investment vehicle and tried opening https://gust.com/launch/pricing but
+### 🇬🇧UK
+I've [called FCA](https://github.com/IslandDAO/IslandDAO.github.io/wiki/Call-with-the-FCA-(Financial-Conduct-Authority)) because I'm physically located in the UK
 
-> We are currently only available to founders operating in the United States.
+### 🇪🇪Estonia
+I've sent an email to Estonian regulator [**with 10 key questions**](https://github.com/IslandDAO/IslandDAO.github.io/wiki/Questions-to-%F0%9F%87%AA%F0%9F%87%AA-Estonian-financial-regulator) that apply to all the jurisdiction.
 
-On the other hand: https://stripe.com/atlas
+## Maybes?
 
-> Trusted by entrepreneurs in more than 140 countries
-> From New York to New Delhi, thousands of people have started their businesses with Stripe Atlas.
+### 🇺🇸Delaware C Corp
 
-We are typically Europe, we are seeking European jurisdiction. On the other hand, see how we separate [ownership and legal structure](https://github.com/IslandDAO/IslandDAO.github.io/wiki/Ownership-and-Legal-Structure). The main holding company could be Delaware C Corp...
+Simply because of the ease of access to the capital from the US.
+
+https://stripe.com/atlas
+
+> Set up your new company as a C Corporation in the state of Delaware. We’ll create the legal documents, file the paperwork, and apply for your Tax ID number. Our goal is to have you in business within a few days.
 
 ### 🇵🇱 Poland
 Simply because I have links to Poland.
@@ -25,7 +30,7 @@ Simply because I have links to Poland.
 Simply because I already have a legal presence there: https://kleros.io/cooperative/
 
 ### 🇲🇹 Malta
-Simply because Binance decided to move their HQ.
+Simply because Binance decided to move their HQ, they must be crypto-friendly.
 
 ### 🇨🇭Switzerland
 Swiss banks and privacy laws legit.
@@ -61,8 +66,10 @@ https://en.m.wikipedia.org/wiki/Channel_Islands
 ### Not really recognized
 
 #### Liberland (would love to)
+https://en.wikipedia.org/wiki/Liberland
 
 #### Transnistria
+https://en.wikipedia.org/wiki/Transnistria
 
 #### Catalonia
 https://en.wikipedia.org/wiki/Trial_of_Catalonia_independence_leaders

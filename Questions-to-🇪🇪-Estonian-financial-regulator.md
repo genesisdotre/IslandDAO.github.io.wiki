@@ -26,17 +26,15 @@ The geographical location of the investors is also "open for business":
 
 ### 2. Shares, equity, valuation, amount of money sought. 
 
-**See also: <a href="https://github.com/IslandDAO/IslandDAO.github.io/wiki/Ownership-and-Legal-Structure">Ownership and Legal Structure</a> and <a href="https://github.com/IslandDAO/IslandDAO.github.io/wiki/Financial-magic">Financial magic</a>.**
-
-**$1m is the price for the island and is good enough to get started.**
-
-**$1m appears like a stretch but is sufficient to get started, get the ball rolling.**
-
-It is good enough because ownership of the island + business plan will be sufficient to get a mortgage from a bank _(ideally negative interest rates)_ to develop real-estate on the island in parallel to sales & marketing of the operating companies.
+**See also: <a href="https://github.com/IslandDAO/IslandDAO.github.io/wiki/Ownership-and-Legal-Structure">Ownership and Legal Structure</a> and <a href="https://github.com/IslandDAO/IslandDAO.github.io/wiki/Financial-magic">Financial magic</a> and <a href="https://github.com/IslandDAO/IslandDAO.github.io/wiki/Which-bank-to-choose%3F">Which bank to choose?</a>
 
 What is the process of issuing shares:
 * Can it be done totally online?
 * Can it be done to non E-Residents?
+
+Hypothetical scenario:
+* Someone sends $30k at $1m valuation - how to update the cap table? 
+* Can we keep internal Google Doc and written confirmation?
 
 ### 3. Forms of payment accepted
 Which of these are OK, which of these are not OK? 

@@ -68,3 +68,9 @@ Ability to structure the deal: https://youtu.be/J_k_rqMfOOw
 A lease purchase option - https://en.wikipedia.org/wiki/Lease-option - is possible but adds complexity.
 
 > In a lease-option, a property owner and tenant agree that, at the end of a specified rental period for a given property, the renter has the option of purchasing the property.
+
+###
+
+These guys are even putting it on the homepage!
+
+![](https://i.imgur.com/6qlBDAC.png)

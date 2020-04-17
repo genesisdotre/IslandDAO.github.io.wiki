@@ -32,13 +32,11 @@ The geographical location of the investors is also "open for business":
 
 **$1m appears like a stretch but is sufficient to get started, get the ball rolling.**
 
-It is good enough because ownership of the island + business plan will be sufficient to get a mortgage from a bank _(ideally negative interest rates)_ to develop real-estate on the island in parallel to sales & marketing of 4️⃣4️⃣4️⃣4️⃣4️⃣ operating companies that will not require that much capital
+It is good enough because ownership of the island + business plan will be sufficient to get a mortgage from a bank _(ideally negative interest rates)_ to develop real-estate on the island in parallel to sales & marketing of the operating companies.
 
-We would like to know what is the process of issuing shares:
-* **A)** Can it be done totally online?
-* **B)** Can it be done to non E-Residents?
-* **C)** Can it be governed by the code or individual investment agreements?
-* **D)** Does it happen automatically once money lands in the bank account?
+What is the process of issuing shares:
+* Can it be done totally online?
+* Can it be done to non E-Residents?
 
 ### 3. Forms of payment accepted
 Which of these are OK, which of these are not OK? 
@@ -59,6 +57,9 @@ Definitely don't want to overcomplicate, might be easier to simplify and require
 <img src="http://marsrobertson.com/mars-wechat.png" width="300">
 
 ### 4. Incorporation
+
+See also [Shopping for jurisdiction](https://github.com/IslandDAO/IslandDAO.github.io/wiki/Shopping-for-jurisdiction)
+See also [Ownership and legal structure](https://github.com/IslandDAO/IslandDAO.github.io/wiki/Ownership-and-Legal-Structure)
 
 **99% it will be private limited company (OÜ)**
 
@@ -118,6 +119,12 @@ Others:
 ### 9. Selling tickets for a reconnaissance due-diligence tour?
 
 Is it OK to sell ticket to a trip and include `0.1%` equity in the package?
+
+Actually check it out: https://www.eventbrite.com/e/island-dao-scouting-reconnaissance-due-diligence-trip-tickets-102851629994
+
+Dates around: https://latitude59.ee/
+
+> Latitude59 is the flagship startup and tech event of the world’s first digital society.
 
 ### 10. Selling services in the future?
 

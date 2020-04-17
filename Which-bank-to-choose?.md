@@ -1,8 +1,3 @@
-### Ideally
-
-* Multisig protection trustless control
-* Transparency, open by default, simplified accounting
-
 ### Able to provide mortgage
 
 There are a lot of [questions](https://github.com/IslandDAO/IslandDAO.github.io/wiki/Questions-to-%F0%9F%87%AA%F0%9F%87%AA-Estonian-financial-regulator) and some [magic](https://github.com/IslandDAO/IslandDAO.github.io/wiki/Financial-magic) involved.
@@ -44,3 +39,8 @@ Being aware of these limitation - your firm has a reputation and is more trustwo
 
 Alternatively, maybe you have another recommendations how to resolve the situation above?
 ```
+
+### Ideally (crypto wet dream)
+
+* Multisig protection trustless control
+* Transparency, open by default, simplified accounting

@@ -21,7 +21,9 @@ Getting a piece of paper saying:
 * 4 individual flats OK
 * external staircase OK
 
-That piece of paper is worth £200-300k for the cost of £2-3k architectural plans, some phone calls a few weeks of waiting.
+That piece of paper is worth £200-300k of additional value. Cost of £2-3k architectural plans, some phone calls a few weeks of waiting. 
+
+**Literally 100x**# 
 
 **Always doing business in a way that everyone wins.**
 

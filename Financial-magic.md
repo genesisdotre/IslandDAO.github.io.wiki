@@ -23,9 +23,9 @@ Getting a piece of paper saying:
 
 That piece of paper is worth £200-300k of additional value. Cost of £2-3k architectural plans, some phone calls a few weeks of waiting. 
 
-**Literally 100x**# 
+#### **Literally 100x**
 
-**Always doing business in a way that everyone wins.**
+#### **Always doing business in a way that everyone wins.**
 
 I live in that place, I really enjoy the area, I said to my friend I’m willing to invest my time, effort, put the money down and buy one of these flats but 🤷‍♀️🤷‍♀️🤷‍♀️
 

@@ -13,6 +13,20 @@ I've [called FCA](https://github.com/IslandDAO/IslandDAO.github.io/wiki/Call-wit
 ### 🇪🇪Estonia
 I've sent an email to Estonian regulator [**with 10 key questions**](https://github.com/IslandDAO/IslandDAO.github.io/wiki/Questions-to-%F0%9F%87%AA%F0%9F%87%AA-Estonian-financial-regulator) that apply to all the jurisdiction.
 
+## Sun 19 Apr 2020 update
+
+Swiss-centric Master Thesis dissertation: https://www.linkedin.com/in/sven-riva-a71077187/
+
+> Finally, a Swiss DAO would reinforce Switzerland’s position as a central actor in the blockchain economy, possibly attracting large investments from abroad.Finally, a Swiss DAO would reinforce Switzerland’s position as a central actor in the blockchain economy, possibly attracting large investments from abroad.
+
+https://youtu.be/QJNzIbisnKY
+> A world's first - giving D.A.O. its legal personality | Malta AIBC Summit May 2019
+
+http://www.justiceservices.gov.mt/DownloadDocument.aspx?app=lp&itemid=29078&l=1
+> The Innovative Technology Arrangements and Services Act
+
+Vermont BBLLC: https://legislature.vermont.gov/statutes/section/11/025/04173
+
 ## Maybes?
 
 ### 🇺🇸Delaware C Corp

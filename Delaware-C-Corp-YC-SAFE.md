@@ -9,5 +9,10 @@ https://gust.com/launch/pricing#start
 <img src="https://i.imgur.com/fBHPliH.png" width=400>
 
 ### Atlas
+https://stripe.com/atlas
 
 https://twitter.com/ricburton/status/1251165387674157057
+
+<img src="https://i.imgur.com/ecwa39c.png" width=600>
+
+For the moment we were thinking it's for online businesses only, after all Stripe offer online payments.

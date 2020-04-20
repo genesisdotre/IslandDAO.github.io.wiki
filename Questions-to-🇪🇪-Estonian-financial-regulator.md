@@ -26,7 +26,7 @@ The geographical location of the investors is also "open for business":
 
 ### 2. Shares, equity, valuation, amount of money sought. 
 
-**See also: <a href="https://github.com/IslandDAO/IslandDAO.github.io/wiki/Ownership-and-Legal-Structure">Ownership and Legal Structure</a> and <a href="https://github.com/IslandDAO/IslandDAO.github.io/wiki/Financial-magic">Financial magic</a> and <a href="https://github.com/IslandDAO/IslandDAO.github.io/wiki/Which-bank-to-choose%3F">Which bank to choose?</a>
+See also: <a href="https://github.com/IslandDAO/IslandDAO.github.io/wiki/Ownership-and-Legal-Structure">Ownership and Legal Structure</a> and <a href="https://github.com/IslandDAO/IslandDAO.github.io/wiki/Financial-magic">Financial magic</a> and <a href="https://github.com/IslandDAO/IslandDAO.github.io/wiki/Which-bank-to-choose%3F">Which bank to choose?</a>
 
 What is the process of issuing shares:
 * Can it be done totally online?

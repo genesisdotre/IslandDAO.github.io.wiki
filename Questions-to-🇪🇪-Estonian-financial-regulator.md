@@ -1,3 +1,5 @@
+These questions are generic, see [shopping for jurisdiction](https://github.com/IslandDAO/IslandDAO.github.io/wiki/Shopping-for-jurisdiction).
+
 These are some general considerations we've been thinking about.
 
 Some of them may appear obvious but our target audience is very broad, we decided to cover all the points, no matter how basic and seemingly obvious.

@@ -5,19 +5,19 @@ On the other hand, see how we optimize [ownership and legal structure](https://g
 The jurisdiction must be stable and offer access to banking services. See [which bank to choose?
 ](https://github.com/IslandDAO/IslandDAO.github.io/wiki/Which-bank-to-choose%3F)
 
-## Progress so far
+## Mon 20 Apr 2020 update
 
-### 🇬🇧UK
-I've [called FCA](https://github.com/IslandDAO/IslandDAO.github.io/wiki/Call-with-the-FCA-(Financial-Conduct-Authority)) because I'm physically located in the UK
+### 🇺🇸Delaware C Corp
 
-### 🇪🇪Estonia
-I've sent an email to Estonian regulator [**with 10 key questions**](https://github.com/IslandDAO/IslandDAO.github.io/wiki/Questions-to-%F0%9F%87%AA%F0%9F%87%AA-Estonian-financial-regulator) that apply to all the jurisdiction.
+[Delaware C Corp YC SAFE](https://github.com/IslandDAO/IslandDAO.github.io/wiki/Delaware-C-Corp-YC-SAFE)
+
+Appears like a standard, strongly leaning towards it. Yesterday activated 14 days countdown to register Delaware Corp C.
 
 ## Sun 19 Apr 2020 update
 
 Swiss-centric Master Thesis dissertation: https://www.linkedin.com/in/sven-riva-a71077187/
 
-> Finally, a Swiss DAO would reinforce Switzerland’s position as a central actor in the blockchain economy, possibly attracting large investments from abroad.Finally, a Swiss DAO would reinforce Switzerland’s position as a central actor in the blockchain economy, possibly attracting large investments from abroad.
+> Finally, a Swiss DAO would reinforce Switzerland’s position as a central actor in the blockchain economy, possibly attracting large investments from abroad. Finally, a Swiss DAO would reinforce Switzerland’s position as a central actor in the blockchain economy, possibly attracting large investments from abroad.
 
 https://youtu.be/QJNzIbisnKY
 > A world's first - giving D.A.O. its legal personality | Malta AIBC Summit May 2019
@@ -27,24 +27,23 @@ http://www.justiceservices.gov.mt/DownloadDocument.aspx?app=lp&itemid=29078&l=1
 
 Vermont BBLLC: https://legislature.vermont.gov/statutes/section/11/025/04173
 
-## Maybes?
+### 🇬🇧UK
+I've [called FCA](https://github.com/IslandDAO/IslandDAO.github.io/wiki/Call-with-the-FCA-(Financial-Conduct-Authority)) because I'm physically located in the UK
 
-### 🇺🇸Delaware C Corp
+### 🇪🇪Estonia
+I've sent an email to Estonian regulator [**with 10 key questions**](https://github.com/IslandDAO/IslandDAO.github.io/wiki/Questions-to-%F0%9F%87%AA%F0%9F%87%AA-Estonian-financial-regulator) that apply to all the jurisdiction.
 
-Simply because of the ease of access to the capital from the US.
+### 🇲🇹 Malta
 
-https://stripe.com/atlas
+**BUT:** https://en.wikipedia.org/wiki/Daphne_Caruana_Galizia
 
-> Set up your new company as a C Corporation in the state of Delaware. We’ll create the legal documents, file the paperwork, and apply for your Tax ID number. Our goal is to have you in business within a few days.
+Killing journalists is a bad press :(
 
 ### 🇵🇱 Poland
 Simply because I have links to Poland.
 
 ### 🇫🇷 France
 Simply because I already have a legal presence there: https://kleros.io/cooperative/
-
-### 🇲🇹 Malta
-Simply because Binance decided to move their HQ, they must be crypto-friendly.
 
 ### 🇨🇭Switzerland
 Swiss banks and privacy laws legit.

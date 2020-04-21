@@ -13,6 +13,8 @@ The jurisdiction must be stable and offer access to banking services. See [which
 
 Appears like a standard, strongly leaning towards it. Yesterday activated 14 days countdown to register Delaware Corp C.
 
+*(this is a personal countdown, a decision made in my mind, a timelock delay before pulling the trigger)*
+
 ## Sun 19 Apr 2020 update
 
 Swiss-centric Master Thesis dissertation: https://www.linkedin.com/in/sven-riva-a71077187/

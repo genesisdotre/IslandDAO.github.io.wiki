@@ -1,4 +1,4 @@
-**Because the island is in Estonia, Estonia is part of EU, the bias is towards the EU or EEA (European Economic Area) jurisdiction.**
+Island is in Estonia, Estonia is part of EU, the bias is towards the EU or EEA (European Economic Area) jurisdiction.
 
 On the other hand, see how we optimize [ownership and legal structure](https://github.com/IslandDAO/IslandDAO.github.io/wiki/Ownership-and-Legal-Structure) and the company that owns the island can be registered in any place on the planet.
 
@@ -28,6 +28,8 @@ http://www.justiceservices.gov.mt/DownloadDocument.aspx?app=lp&itemid=29078&l=1
 > The Innovative Technology Arrangements and Services Act
 
 Vermont BBLLC: https://legislature.vermont.gov/statutes/section/11/025/04173
+
+## Initial research
 
 ### 🇬🇧UK
 I've [called FCA](https://github.com/IslandDAO/IslandDAO.github.io/wiki/Call-with-the-FCA-(Financial-Conduct-Authority)) because I'm physically located in the UK

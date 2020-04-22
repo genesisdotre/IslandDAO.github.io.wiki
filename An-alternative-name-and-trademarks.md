@@ -10,6 +10,10 @@ The difficulty with the trademark:
 * which classes
 * which jurisdictions
 
+### UK example
+
+* https://entrepreneurhandbook.co.uk/trademark-registration-in-the-uk/
+
 ### Trademark squatting
 
 https://www.wipo.int/publications/en/details.jsp?id=3966&plang=EN

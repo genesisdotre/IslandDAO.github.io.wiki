@@ -6,6 +6,10 @@ Better convertible debt: https://blog.ycombinator.com/announcing-the-safe-a-repl
 
 I'm sold!
 
+**TODO:** Analyse shortcomings: https://techcrunch.com/2017/07/08/why-safe-notes-are-not-safe-for-entrepreneurs/
+
+> Do you believe this is a shortcoming of the SAFE or does this analysis also apply when using convertible notes? 
+
 ### Gust
 
 https://gust.com/launch/pricing#start

@@ -16,8 +16,10 @@ https://www.independentcurrencies.com/
 
 ### Grandiose vision
 
-1:1 Great Pyramid of Giza replica
+1:1 Great Pyramid of Giza replica floating island
 
 https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza
 
-Use ultra-lightweight materials that are conducive to electricity. 
+Use ultra-lightweight materials that are conducive to electricity, have the spinning merkaba suspended in the electromagnetic field:
+
+![](https://i.imgur.com/fBwlRcb.gif)

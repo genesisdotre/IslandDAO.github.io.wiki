@@ -1,6 +1,20 @@
-**RED FLAG**
+### Key points, email from a lawyer
 
-Why is it so complicated?
+* We will go to the land register to obtain the most recent land register information on the property and also apply for information on any liens on the property for tax debts or court filings against the owner if they are registred.
+
+  * https://xgis.maaamet.ee/ky/63902:001:3377
+  * https://xgis.maaamet.ee/ky/63902:001:3378
+
+* Check the owners and their tax status at the tax office; look at any legal or court claims against the owners; on-going litigation, etc. If the seller is married, then we may need permission from the wife or husband.
+
+* We must meet the Hiiumaa Environmental Department about your plan to develop the island.
+
+* We must visit the Estonian Environmental Department to seek their guidance on your plans to develop the island.
+
+* We should engage a construction specialist to review the soil and ground water and any possibility there is unexploded bombs and ordinance from the Second World War on the island as there is a huge amount of ordinance on all of the Estronian islands from the First and Second World Wars.
+
+
+### Email from a lawyer was complicated
 
 I cannot reasonably agree to that:
 
@@ -13,4 +27,6 @@ Tried pushing back and negotiating a little bit:
 
 I think it's fair, reasonable, acceptable.  Top dollar for top services, admin rate for "save as .PDF" from some public facing website.
 
+<!--
 <img src="https://i.imgur.com/T2Qr4Af.jpg">
+-->

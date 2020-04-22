@@ -14,6 +14,10 @@ The difficulty with the trademark:
 
 * https://entrepreneurhandbook.co.uk/trademark-registration-in-the-uk/
 
+### Elon Musk companies
+https://medium.com/@ebaqdesign/logos-of-elon-musks-brands-tesla-spacex-and-the-boring-company-explained-2ca16d105e3a
+![](https://miro.medium.com/max/3840/1*7NvUhzDX1Vc0Xn0phGzpUw.jpeg)
+
 ### Trademark squatting
 
 https://www.wipo.int/publications/en/details.jsp?id=3966&plang=EN

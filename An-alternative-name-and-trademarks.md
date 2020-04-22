@@ -1,6 +1,6 @@
 There is one alternative name to "Island DAO". It has `.com` domain with $20k buy now price and I put together a low ball offer, will see how it goes...
 
-### Items required...
+Items required:
 
 * Domain
 * Name of the company

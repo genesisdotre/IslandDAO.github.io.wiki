@@ -2,8 +2,8 @@
 
 * We will go to the land register to obtain the most recent land register information on the property and also apply for information on any liens on the property for tax debts or court filings against the owner if they are registred.
 
-  * https://xgis.maaamet.ee/ky/63902:001:3377
-  * https://xgis.maaamet.ee/ky/63902:001:3378
+  * https://xgis.maaamet.ee/ky/63902:001:3377 ➡️ https://kinnistusraamat.rik.ee/PealeheOtsinguTulemus.aspx?term=63902:001:3378&kehtetuOmanik=false&oigustatudIsik=false&praeguneaeg=1587629942574&iestate=110088&OC=&rnr=0&showing=eventType=1#Scroll
+  * https://xgis.maaamet.ee/ky/63902:001:3378 ➡️ https://kinnistusraamat.rik.ee/PealeheOtsinguTulemus.aspx?kadasterAadress=&nimi=&regNrIsikuKood=63902:001:3378&kehtetuOmanik=false&oigustatudIsik=false&iestate=110088&OC=&rnr=1&pageNum=&lang=Eng
 
 * Check the owners and their tax status at the tax office; look at any legal or court claims against the owners; on-going litigation, etc. If the seller is married, then we may need permission from the wife or husband.
 

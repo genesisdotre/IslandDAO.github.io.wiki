@@ -30,3 +30,15 @@ I think it's fair, reasonable, acceptable.  Top dollar for top services, admin r
 <!--
 <img src="https://i.imgur.com/T2Qr4Af.jpg">
 -->
+
+### Extra due diligence required
+
+https://arileht.delfi.ee/news/uudised/kaart-ja-fotod-rikastele-saari-muuv-lehekulg-pakub-ka-kaht-eesti-saart?id=71921415
+
+> According to the business newspaper, Hõralaid belongs to the scandalous businessman, former Werol owner Erki Aavik. This island was written in 2006 in the name of Mariette Aavik. This was the time when Erki Aavik was being investigated. During that period, he gave up a large amount of real estate. In 2013, however, Hõralaid has returned to the man. Now it's on sale. 
+
+**I see this as an opportunity.**
+
+The distressed property, debt, investigation. Just ensure everything is legal and get insurance: https://www.investopedia.com/terms/t/title_insurance.asp
+
+I think with solid due-diligence and insurance it will be legit.

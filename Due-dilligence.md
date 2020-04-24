@@ -42,3 +42,9 @@ https://arileht.delfi.ee/news/uudised/kaart-ja-fotod-rikastele-saari-muuv-leheku
 The distressed property, debt, investigation. Just ensure everything is legal and get insurance: https://www.investopedia.com/terms/t/title_insurance.asp
 
 I think with solid due-diligence and insurance it will be legit.
+
+### Much lower price on Russian website
+
+https://prian.ru/price/estonia-3421-2758293.html
+
+See also [what is the fair price for the island?](https://github.com/IslandDAO/IslandDAO.github.io/wiki/What-is-the-fair-price-for-the-island%3F) and [personal compensation](https://github.com/IslandDAO/IslandDAO.github.io/wiki/Personal-compensation) - my intention is to find a sweet spot and do the business in a way that everyone wins - see also [financial magic](https://github.com/IslandDAO/IslandDAO.github.io/wiki/Financial-magic).

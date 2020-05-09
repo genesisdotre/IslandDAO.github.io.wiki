@@ -1,4 +1,8 @@
+### ~Island DAO~ ➡️ BaseX island ➡️ [basexisland.com](https://basexisland.com)
+
 ### 1️⃣ [Which bank to choose?](https://github.com/IslandDAO/IslandDAO.github.io/wiki/Which-bank-to-choose%3F)
+
+> Access to banking services is a deal-breaker, 20% downpayment releases a lot of cashflow.
 
 ### 2️⃣ [Shopping for jurisdiction](https://github.com/IslandDAO/IslandDAO.github.io/wiki/Shopping-for-jurisdiction)
 

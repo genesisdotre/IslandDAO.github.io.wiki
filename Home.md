@@ -1,4 +1,4 @@
-### ~Island DAO~ ➡️ BaseX island ➡️ [basexisland.com](https://basexisland.com)
+### **~Island DAO~ ➡️ BaseX island ➡️ [basexisland.com](https://basexisland.com)**
 
 ### 1️⃣ [Which bank to choose?](https://github.com/IslandDAO/IslandDAO.github.io/wiki/Which-bank-to-choose%3F)
 

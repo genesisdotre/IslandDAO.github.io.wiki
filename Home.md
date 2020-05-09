@@ -1,4 +1,12 @@
-### **~Island DAO~ ➡️ BaseX island ➡️ [basexisland.com](https://basexisland.com)**
+# **~Island DAO~ ➡️ BaseX island ➡️ [basexisland.com](https://basexisland.com)**
+
+You can read more about the rebrand in the [Google Doc](https://docs.google.com/document/d/1ASS5Q2neSSJJJMxK9Twen1DfaB3KZd2qyAQYrUonhLs/edit).
+
+Probably the main reason: BaseX is much bigger than just the island!
+
+See this talk about the operating system for humanity: https://twitter.com/genesisdotre/status/1256495939319222272
+
+---
 
 ### 1️⃣ [Which bank to choose?](https://github.com/IslandDAO/IslandDAO.github.io/wiki/Which-bank-to-choose%3F)
 
